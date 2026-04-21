@@ -9,14 +9,17 @@ I work across frontend and backend, with a strong focus on **performance, scalab
 ## 🔥 Core Expertise
 
 ### 🖥️ Frontend
-- React, TypeScript
+- React, Angular, Next.js ,TypeScript
 - Micro Frontends (single-spa)
 - Performance optimization (lazy loading, memoization)
 - Responsive & scalable UI architecture
 
 ### ⚙️ Backend
 - Node.js (Clustering, Performance tuning)
+- Bun.js
+- Python
 - Express.js
+- Fastify
 - REST API design
 
 ### 🗄️ Database
