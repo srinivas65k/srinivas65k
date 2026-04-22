@@ -98,12 +98,6 @@ Microservices, RabbitMQ, WebSockets, Docker
 
 ---
 
-## 📊 GitHub Stats
-
-![Srinivas's GitHub stats](https://github-readme-stats.vercel.app/api?username=srinivas65k&show_icons=true&theme=radical)
-
----
-
 ## 📫 Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/kurikuri-srinivas-aa489119b  
